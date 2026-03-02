@@ -13,7 +13,6 @@ public class TwoSum {
             if(map.containsKey(found)) {
                 return new int[] {map.get(found),i};
             }
-
             map.put(arr[i],i);
         }
 
